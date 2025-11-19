@@ -11,26 +11,29 @@
 </head>
 
 <body onload="init()">
-    <nav class="navbar bg-body-tertiary">
+    <nav class="navbar bg-dark">
         <div class="container-fluid">
-            <span class="navbar-brand mb-0 h1">Navbar</span>
+            <span class="navbar-brand text-center  text-light  mb-0 h1">QuizApp</span>
         </div>
     </nav>
     <div class="container">
         <div class="card quiz-card">
-            <img src="./img/pencil.jpg" class="card-img-top">
+            <img src="./img/pencil.jpg" id="header-image" class="card-img-top">
+            <div class="progress" role="progressbar" aria-label="Success example">
+  <div class="progress-bar text-bg-success" id="progress-bar" style="width: 0%"></div>
+</div>
             <div class="card-body" id="endScreen" style="display: none;">
-                <div class="text-center">Quiz beendet!</div>
-                <div>
-                    <img class="width-100" src="./img/winner.jpg" alt="">
-                </div class="text-center">
+                <div class="text-center text-center-quiz">Quiz beendet!</div>
+
              <div class="text-center">
                 Du hast <b id="right-amaunt-Of-Questions"></b> Fragen von <b id="amaunt-Of-Questions"></b> richtig beantwortet
              </div>  
                 <p class="text-center" id="testResult"></p>
+                <div class="button-row">
+                    <button class="btn " id="restartButton" onclick="restartGame()">Erneut Spiel</button>
+                </div>
             </div>
-
-            <div class="card-body" id="questionBody">
+                <div class="card-body" id="questionBody">
                 <h5 class="card-title" id="questionText">Frage</h5>
                 <div class="card quiz-answer mb-2" onclick="answer('answer_1')">
                     <div class="card-body" id="answer_1">
@@ -56,7 +59,7 @@
                     <span>
                         <b id="orderQuestion"></b> von <b id="all-questions">5</b> Fragen
                     </span>
-                    <button class="btn btn-primary" onclick="nextQuestion()" id="nextButton" disabled>Nächste
+                    <button class="btn btn-danger" onclick="nextQuestion()" id="nextButton" disabled>Nächste
                         Frage</button>
                 </div>
             </div>

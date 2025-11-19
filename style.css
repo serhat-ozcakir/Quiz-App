@@ -31,3 +31,16 @@ body{
 .text-center{
     text-align: center;
 }
+.container-fluid {
+    display: flex;
+    justify-content: center !important;
+}
+
+.text-center-quiz{
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+.button-row{
+    display: flex;
+    justify-content: center;
+}
